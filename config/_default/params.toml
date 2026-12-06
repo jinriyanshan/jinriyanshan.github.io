@@ -27,20 +27,35 @@ favicon = "img/jryslogo10.png"
 
 [comments]
     enabled  = true
-    provider = "giscus"
+    provider = "waline"
 
-    [comments.giscus]
-        repo = "jinriyanshan/ystoday"
-        repoId = "R_kgDORIoO7g"
-        category = "General"
-        categoryId = "DIC_kwDORIoO7s4C1-Yt"
-        mapping = "pathname"
-        strict = "0"
-        reactionsEnabled = "1"
-        emitMetadata = "0"
-        inputPosition = "bottom"
-        theme = "preferred_color_scheme"
+    [comments.waline]
+        serverURL = "https://waline-server-bay-two.vercel.app"
         lang = "zh-CN"
+        dark = "html[data-scheme='dark']"
+        requiredMeta = ["nick"]
+        emoji = ["https://unpkg.com/@waline/emojis@1.2.0/tw-emoji"]
+
+        [comments.waline.locale]
+            placeholder = "欢迎在今日燕山留言～"
+            nick = "昵称"
+            mail = "邮箱（选填）"
+            link = "网址（选填）"
+            submit = "提交评论"
+
+    # Giscus 配置已停用，保留仅作备用参考
+    # [comments.giscus]
+    #     repo = "jinriyanshan/ystoday"
+    #     repoId = "R_kgDORIoO7g"
+    #     category = "General"
+    #     categoryId = "DIC_kwDORIoO7s4C1-Yt"
+    #     mapping = "pathname"
+    #     strict = "0"
+    #     reactionsEnabled = "1"
+    #     emitMetadata = "0"
+    #     inputPosition = "bottom"
+    #     theme = "preferred_color_scheme"
+    #     lang = "zh-CN"
 
 # 清空 customHead，避免冲突
 customHead = ''''''
