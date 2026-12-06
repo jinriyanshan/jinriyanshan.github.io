@@ -1,5 +1,5 @@
 # Change baseurl before deploy
-baseurl      = "https://ystoday.pages.dev/"
+baseurl      = "https://jinriyanshan.github.io/"
 languageCode = "zh-cn"
 title        = "今日燕山网"
 
