@@ -19,7 +19,7 @@ main {
     background: rgba(255, 255, 255, 0.85) !important;
 }
 
-// 深色模式：恢复主题原生深色外观，避免白底浅字
+// 深色模式：隐藏背景图，内容容器恢复主题原生深色卡片背景
 [data-scheme='dark'] body {
     background-image: none !important;
 }
@@ -33,5 +33,11 @@ main {
 [data-scheme='dark'] article,
 [data-scheme='dark'] section,
 [data-scheme='dark'] main {
-    background: transparent !important;
+    background: var(--card-background) !important;
+}
+
+// 深色模式：侧边栏恢复主题原生深色，文字用主题变量
+[data-scheme='dark'] .sidebar {
+    background: var(--card-background) !important;
+    color: var(--card-text-color-main) !important;
 }
