@@ -1,3 +1,4 @@
+// 浅色模式：保留自定义背景图效果
 body {
     background-image: url('/img/background1.png') !important;
     background-size: 45%;
@@ -15,5 +16,22 @@ section.article-content,
 article,
 section,
 main {
-    background: rgba(255,255,255,0.85) !important;
+    background: rgba(255, 255, 255, 0.85) !important;
+}
+
+// 深色模式：恢复主题原生深色外观，避免白底浅字
+[data-scheme='dark'] body {
+    background-image: none !important;
+}
+
+[data-scheme='dark'] .main-article,
+[data-scheme='dark'] .article-content,
+[data-scheme='dark'] .article-page,
+[data-scheme='dark'] .article-list,
+[data-scheme='dark'] .widget,
+[data-scheme='dark'] section.article-content,
+[data-scheme='dark'] article,
+[data-scheme='dark'] section,
+[data-scheme='dark'] main {
+    background: transparent !important;
 }
