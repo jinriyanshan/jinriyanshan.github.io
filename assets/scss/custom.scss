@@ -1,12 +1,5 @@
-// 浅色模式：保留自定义背景图效果
-body {
-    background-image: url('/img/background1.png') !important;
-    background-size: 45%;
-    background-position: 70% center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-
+// 内容容器样式：浅色模式半透明白，深色模式半透明深色
+// 背景图由 head/custom.html 内联样式实现（避免与主题 body 背景冲突）
 .main-article,
 .article-content,
 .article-page,
@@ -16,12 +9,7 @@ section.article-content,
 article,
 section,
 main {
-    background: rgba(255, 255, 255, 0.85) !important;
-}
-
-// 深色模式：隐藏背景图，内容容器恢复主题原生深色卡片背景
-[data-scheme='dark'] body {
-    background-image: none !important;
+    background: rgba(255, 255, 255, 0.88) !important;
 }
 
 [data-scheme='dark'] .main-article,
@@ -33,11 +21,10 @@ main {
 [data-scheme='dark'] article,
 [data-scheme='dark'] section,
 [data-scheme='dark'] main {
-    background: var(--card-background) !important;
+    background: rgba(48, 48, 48, 0.82) !important;
 }
 
-// 深色模式：侧边栏恢复主题原生深色，文字用主题变量
 [data-scheme='dark'] .sidebar {
-    background: var(--card-background) !important;
+    background: rgba(48, 48, 48, 0.82) !important;
     color: var(--card-text-color-main) !important;
 }

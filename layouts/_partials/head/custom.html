@@ -1,1 +1,21 @@
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+
+<script>
+(function () {
+  function addWatermark() {
+    if (document.getElementById('yan-watermark') || !document.body) return;
+    var d = document.createElement('div');
+    d.id = 'yan-watermark';
+    d.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:9999;pointer-events:none;' +
+      'background-image:url(/img/background1.png);background-size:50% auto;background-position:center center;' +
+      'background-repeat:no-repeat;opacity:0.15;';
+    document.body.insertBefore(d, document.body.firstChild);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addWatermark);
+  } else {
+    addWatermark();
+  }
+  window.addEventListener('load', addWatermark);
+})();
+</script>
