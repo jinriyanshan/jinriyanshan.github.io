@@ -31,14 +31,6 @@
         icon = "phone"
 
 [[main]]
-    identifier = "links"
-    name = "友情链接"
-    url = "/links/"
-    weight = 5
-    [main.params]
-        icon = "link"
-
-[[main]]
     identifier = "novel"  # 唯一标识符，不再重复
     name = "小说连载"
     url = "/page/novel/"       # 独立路径，和搜索区分开
