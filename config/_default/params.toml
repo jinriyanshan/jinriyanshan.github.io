@@ -37,7 +37,7 @@ favicon = "img/jryslogo10.png"
         emoji = ["https://unpkg.com/@waline/emojis@1.2.0/tw-emoji"]
 
         [comments.waline.locale]
-            placeholder = "欢迎在今日燕山留言～"
+            placeholder = "欢迎在今日燕山留言～评论需经审核后显示"
             nick = "昵称"
             mail = "邮箱（选填）"
             link = "网址（选填）"
