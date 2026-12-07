@@ -28,3 +28,14 @@ main {
     background: rgba(48, 48, 48, 0.82) !important;
     color: var(--card-text-color-main) !important;
 }
+
+// 侧边栏菜单：压缩项间距，让全部菜单项在较矮的窗口里也能完整显示
+// （主题默认 gap:30px，7项+顶部logo会超出可视高度，把"小说连载/站内搜索"挤进滚动区）
+aside.left-sidebar ol.menu {
+    gap: 12px !important;
+}
+// 同时把顶部 logo/站点信息区的下边距收紧一点，给菜单腾空间
+aside.left-sidebar .author-card,
+aside.left-sidebar .sidebar-author {
+    margin-bottom: 8px !important;
+}
